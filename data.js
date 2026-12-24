@@ -7,11 +7,11 @@ window.VOCABAPP_DATA = {
       "channel": "stable",
       "platform": "Windows x64",
       "publishedAt": "2026-12-22",
-      "size": 478858395,
-      "filename": "英语通安装程序V1.1",
-      "sha256": "7cc16266fadc151c22301c4b723d57fbb1ba85e94d87c08396d71d0a2337d35c",
-      "notes": "",
-      "downloadUrl": "https://github.com/lm182-code/lm182-code.github.io/releases/download/v1.1/英语通安装程序V1.1"
+      "size": 446755779,
+      "filename": "_v1.1.exe",
+      "sha256": "0f2c34e5a7ed5b53de39efe46b03d9db56b6841b18ee6ba83a5a7cbdd1a478c7",
+      "notes": "- 优化录音逻辑\n- 新增笔记本功能",
+      "downloadUrl": "https://github.com/lm182-code/lm182-code.github.io/releases/download/%E8%8B%B1%E8%AF%AD%E9%80%9AV1.1/_v1.1.exe"
     }
   ],
   "announcements": [
@@ -22,7 +22,6 @@ window.VOCABAPP_DATA = {
       "publishedAt": "2026-12-22",
       "body": "更新版本时无需清除旧版数据，只需下载新版本安装包另存为本地电脑目录，双击安装在旧目录即可，用户数据不丢失运行"
     },
-  
     {
       "title": "安装与运行环境说明（Windows 10 / 11）",
       "version": "",
