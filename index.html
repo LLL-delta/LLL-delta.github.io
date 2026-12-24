@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英语通 VocabApp · 官方下载与更新公告</title>
+<meta name="description" content="英语通 VocabApp 官方站点：查看版本更新公告，免费下载 Windows 桌面版安装包，无需登录。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#2563eb; --brand-dark:#1d4ed8; --brand-soft:#eff4ff;
+  --text:#111827; --text-2:#4b5563; --text-3:#8a919e;
+  --line:#e6e8ec; --bg:#ffffff; --bg-soft:#f7f8fa;
+  --ok:#15803d; --ok-bg:#ecfdf3; --warn:#b45309; --warn-bg:#fff7e6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;height:56px;gap:14px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:16px;color:var(--text)}
+.logo i{width:28px;height:28px;border-radius:7px;background:var(--brand);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;font-size:15px}
+.logo small{font-weight:500;color:var(--text-3);font-size:12.5px;margin-left:2px}
+.nav{margin-left:auto;display:flex;gap:22px;font-size:14px}
+.nav a{color:var(--text-2)}
+.nav a:hover{color:var(--brand);text-decoration:none}
+.hero{padding:52px 0 30px;border-bottom:1px solid var(--line)}
+.hero .tag{display:inline-block;font-size:12.5px;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:3px 11px;margin-bottom:14px}
+.hero h1{font-size:34px;line-height:1.3;font-weight:700;letter-spacing:-.3px}
+.hero p{margin-top:12px;color:var(--text-2);font-size:15.5px;max-width:600px}
+.hero-meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--text-3);font-size:13.5px}
+.hero-meta b{color:var(--text);font-weight:600}
+section{padding:38px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:18px}
+.sec-head h2{font-size:19px;font-weight:700}
+.sec-head span{font-size:13px;color:var(--text-3)}
+.rel{border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:14px;background:#fff}
+.rel.latest{border-color:#bfd3fe;background:linear-gradient(180deg,#fbfcff, #fff)}
+.rel-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.rel-ver{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.badge{font-size:12px;border-radius:6px;padding:1px 8px;border:1px solid transparent;line-height:1.7}
+.badge.stable{color:var(--ok);background:var(--ok-bg);border-color:#bbe5c8}
+.badge.beta{color:var(--warn);background:var(--warn-bg);border-color:#f3d9a4}
+.badge.new{color:var(--brand);background:var(--brand-soft);border-color:#c7d7fe}
+.rel-title{font-weight:600;font-size:15px;margin-top:6px}
+.rel-sub{font-size:13px;color:var(--text-3);margin-top:3px}
+.rel-notes{margin:12px 0 0 0;padding:0;list-style:none;color:var(--text-2);font-size:14px}
+.rel-notes li{padding-left:16px;position:relative}
+.rel-notes li::before{content:"";position:absolute;left:2px;top:.68em;width:5px;height:5px;border-radius:50%;background:#b8c0cc}
+.rel-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--brand);color:#fff;font-size:14px;font-weight:600;padding:8px 18px;border-radius:8px;border:1px solid var(--brand);cursor:pointer}
+.btn:hover{background:var(--brand-dark);border-color:var(--brand-dark);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--text-2);border-color:var(--line);font-weight:500;padding:6px 12px;font-size:13px}
+.btn.ghost:hover{border-color:#cfd4dc;color:var(--text)}
+.sha{font-family:Consolas,ui-monospace,monospace;font-size:12px;color:var(--text-3);word-break:break-all}
+.filemeta{font-size:13px;color:var(--text-3)}
+.ann{border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:14px}
+.ann-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ann-date{font-size:13px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.ann h3{font-size:16px;font-weight:700;margin-top:4px;flex-basis:100%}
+.ann-body{margin-top:10px;color:var(--text-2);font-size:14px}
+.ann-body h4{font-size:14px;color:var(--text);margin:14px 0 4px;font-weight:700}
+.ann-body p{margin:6px 0}
+.ann-body ul{margin:4px 0;padding-left:18px}
+.ann-body li{margin:2px 0}
+.empty{color:var(--text-3);font-size:14px;border:1px dashed var(--line);border-radius:10px;padding:24px;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--bg-soft)}
+.step b{display:block;font-size:14px;margin-bottom:4px}
+.step b i{font-style:normal;display:inline-flex;width:20px;height:20px;border-radius:50%;background:var(--brand);color:#fff;font-size:12px;align-items:center;justify-content:center;margin-right:7px}
+.step p{font-size:13.5px;color:var(--text-2)}
+footer{padding:26px 0 36px;color:var(--text-3);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media (max-width:720px){
+  .hero h1{font-size:26px}
+  .nav{gap:14px;font-size:13px}
+  .steps{grid-template-columns:1fr}
+  .rel,.ann{padding:16px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>V</i>英语通<small>VocabApp</small></a>
+    <nav class="nav">
+      <a href="#download">版本下载</a>
+      <a href="#news">更新公告</a>
+      <a href="#install">安装说明</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="tag">官方站点 · 无需登录 · 直接下载</span>
+    <h1>英语通 VocabApp</h1>
+    <p>面向 Windows 的离线英语学习工具：背单词、真题例句、离线发音评测与跟读评分。本页发布版本更新公告与各版本安装包。</p>
+    <div class="hero-meta" id="heroMeta"></div>
+  </div>
+
+  <div class="wrap">
+    <section id="download">
+      <div class="sec-head"><h2>版本下载</h2><span>点按钮直接下载，不需要注册或登录</span></div>
+      <div id="releaseList"></div>
+    </section>
+
+    <section id="news">
+      <div class="sec-head"><h2>更新公告</h2><span>按发布时间排序</span></div>
+      <div id="annList"></div>
+    </section>
+
+    <section id="install">
+      <div class="sec-head"><h2>安装说明</h2><span>三步上手</span></div>
+      <div class="steps">
+        <div class="step"><b><i>1</i>下载并解压</b><p>下载 zip 后右键「全部解压」，不要直接在压缩包里双击运行；路径建议不含中文和空格，如 <code>D:\VocabApp</code>。</p></div>
+        <div class="step"><b><i>2</i>双击启动</b><p>双击 <code>VocabApp.exe</code>，首次启动会初始化词库，约需 10 秒。需要 64 位 Windows 10（1809 及以上）或 Windows 11。</p></div>
+        <div class="step"><b><i>3</i>升级覆盖</b><p>新版下载后解压覆盖原目录即可，词库、学习记录都在原目录里，不会丢失。</p></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 英语通 VocabApp</span>
+    <span id="footVer"></span>
+  </div>
+</footer>
+
+<!-- 站点数据：公告与版本清单都在 data.js 里，改它即可更新页面 -->
+<script src="data.js"></script>
+<script>
+(function(){
+  var D = window.VOCABAPP_DATA || {releases:[], announcements:[]};
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+  function fmtSize(n){
+    if(!n) return '';
+    if(n >= 1073741824) return (n/1073741824).toFixed(2) + ' GB';
+    if(n >= 1048576) return (n/1048576).toFixed(1) + ' MB';
+    return Math.round(n/1024) + ' KB';
+  }
+  function fmtDate(s){ return (s || '').slice(0, 10); }
+  function cmpVer(a, b){
+    var pa = String(a||'0').replace(/^v/i,'').split('.').map(Number), pb = String(b||'0').replace(/^v/i,'').split('.').map(Number);
+    for(var i=0;i<Math.max(pa.length,pb.length);i++){ var x=pa[i]||0, y=pb[i]||0; if(x!==y) return x-y; }
+    return 0;
+  }
+  function renderRich(text){
+    var out = [], list = null;
+    function flush(){ if(list){ out.push('<ul>' + list.map(function(t){ return '<li>' + t + '</li>'; }).join('') + '</ul>'); list = null; } }
+    String(text||'').split(/\r?\n/).forEach(function(raw){
+      var line = raw.trim(); if(!line) return;
+      if(/^-\s+/.test(line)){ (list = list || []).push(esc(line.replace(/^-\s+/,'')));
+      } else if(/^##\s+/.test(line)){ flush(); out.push('<h4>' + esc(line.replace(/^##\s+/,'')) + '</h4>');
+      } else { flush(); out.push('<p>' + esc(line) + '</p>'); }
+    });
+    flush(); return out.join('');
+  }
+
+  var releases = (D.releases || []).slice().sort(function(a,b){ return cmpVer(b.version, a.version); });
+  var latest = releases[0];
+
+  var meta = [];
+  if(latest) meta.push('当前最新版本 <b>v' + esc(latest.version) + '</b>');
+  meta.push('更新时间 <b>' + esc(fmtDate(latest && latest.publishedAt)) + '</b>');
+  meta.push('平台 <b>' + esc((latest && latest.platform) || 'Windows x64') + '</b>');
+  document.getElementById('heroMeta').innerHTML = meta.map(function(m){ return '<span>' + m + '</span>'; }).join('');
+
+  var rl = document.getElementById('releaseList');
+  if(!releases.length){ rl.innerHTML = '<div class="empty">暂时还没有发布的安装包</div>'; }
+  else {
+    rl.innerHTML = releases.map(function(r, i){
+      var notes = (r.notes || '').split(/\r?\n/).map(function(s){ return s.replace(/^\s*[-•]\s*/, '').trim(); }).filter(Boolean);
+      var badge = r.channel === 'beta' ? '<span class="badge beta">预发布</span>' : '<span class="badge stable">稳定版</span>';
+      var isLatest = (i === 0);
+      var href = r.downloadUrl || '#';
+      return '<article class="rel' + (isLatest ? ' latest' : '') + '">' +
+        '<div class="rel-top"><span class="rel-ver">v' + esc(r.version) + '</span>' + badge + (isLatest ? '<span class="badge new">最新</span>' : '') + '</div>' +
+        '<div class="rel-title">' + esc(r.title || '') + '</div>' +
+        '<div class="rel-sub">' + esc(r.platform || '') + ' · ' + esc(fmtDate(r.publishedAt)) + (r.size ? ' · ' + fmtSize(r.size) : '') + '</div>' +
+        (notes.length ? '<ul class="rel-notes">' + notes.map(function(n){ return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' : '') +
+        '<div class="rel-foot">' +
+          '<a class="btn" href="' + esc(href) + '" target="_blank" rel="noopener" download>下载安装包' + (r.size ? '（' + fmtSize(r.size) + '）' : '') + '</a>' +
+          (r.filename ? '<span class="filemeta">' + esc(r.filename) + '</span>' : '') +
+        '</div>' +
+        (r.sha256 ? '<div class="rel-foot" style="margin-top:10px"><span class="sha">SHA256: ' + esc(r.sha256) + '</span><button class="btn ghost" data-sha="' + esc(r.sha256) + '">复制</button></div>' : '') +
+      '</article>';
+    }).join('');
+    rl.addEventListener('click', function(e){
+      var b = e.target.closest('[data-sha]'); if(!b) return;
+      var t = b.getAttribute('data-sha');
+      function done(){ var old = b.textContent; b.textContent = '已复制'; setTimeout(function(){ b.textContent = old; }, 1200); }
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, fallback); } else fallback();
+      function fallback(){ var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); done(); }catch(err){} document.body.removeChild(ta); }
+    });
+  }
+
+  var anns = (D.announcements || []).slice().sort(function(a,b){
+    if(!!b.pinned !== !!a.pinned) return (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0);
+    return String(b.publishedAt || '').localeCompare(String(a.publishedAt || ''));
+  });
+  var al = document.getElementById('annList');
+  if(!anns.length){ al.innerHTML = '<div class="empty">还没有更新公告</div>'; }
+  else {
+    al.innerHTML = anns.map(function(a){
+      return '<article class="ann">' +
+        '<div class="ann-head">' +
+          '<span class="ann-date">' + esc(fmtDate(a.publishedAt)) + '</span>' +
+          (a.version ? '<span class="badge new">' + esc(a.version) + '</span>' : '') +
+          (a.pinned ? '<span class="badge stable">置顶</span>' : '') +
+          '<h3>' + esc(a.title) + '</h3>' +
+        '</div>' +
+        '<div class="ann-body">' + renderRich(a.body) + '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  document.getElementById('footVer').textContent = latest ? ('最新版本 v' + latest.version) : '';
+})();
+</script>
+</body>
+</html>
